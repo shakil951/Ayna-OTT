@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-04T06:42:21.878676+06:00",
+    "updated_at": "2026-12-06T12:53:44.868112+06:00",
     "total_channels": 233,
     "channels": [
         {
@@ -119,6 +119,13 @@
             "name": "SA TV",
             "link": "https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b6f2363fef23e117f9a13b7c185ce26c_playmist_satv.png",
+            "category": "Bangla"
+        },
+        {
+            "id": "019de785-399f-7d6a-9f41-dc7f834b3300",
+            "name": "TV9 Bangla",
+            "link": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c08302f7fbe506a998e74c89fcf08ac_playmist_tv9_bangla_400x400.jpg",
             "category": "Bangla"
         },
         {
@@ -444,6 +451,13 @@
             "category": "Channels"
         },
         {
+            "id": "019de785-3bb3-70ca-b613-205c5c22da6b",
+            "name": "Discovery Science",
+            "link": "https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b4a182b0d66620e67de189fa25763c3e_playmist_discovery_science400x400.jpg",
+            "category": "Channels"
+        },
+        {
             "id": "019de785-3a1e-7c94-91e5-6b6755d5ab6b",
             "name": "Disney Channel",
             "link": "https://tvsen7.aynaott.com/disney/index.m3u8",
@@ -637,6 +651,13 @@
             "name": "Kids TV",
             "link": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_a183518a2fa3c3364313a8d04ff2feb4_playmist_pbs_kids_400x400.jpg",
+            "category": "Channels"
+        },
+        {
+            "id": "019de785-3bd7-7f2e-bd91-7b0fca28970f",
+            "name": "LAFF TV",
+            "link": "https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_4d77b602c1d8bbdb885ddc7e186d440e_playmist_laff_tv_400x400.jpg",
             "category": "Channels"
         },
         {
@@ -892,13 +913,6 @@
             "category": "Channels"
         },
         {
-            "id": "019de785-399f-7d6a-9f41-dc7f834b3300",
-            "name": "TV9 Bangla",
-            "link": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c08302f7fbe506a998e74c89fcf08ac_playmist_tv9_bangla_400x400.jpg",
-            "category": "Channels"
-        },
-        {
             "id": "019de785-3a3a-76b6-a529-d6cfa50a835f",
             "name": "TV9 Bharatvarsh",
             "link": "https://tvsen3.aynaott.com/v9NqPxRd/index.m3u8",
@@ -943,7 +957,7 @@
         {
             "id": "01a1354e-5a92-70b0-b6d5-9a089d27c2c7",
             "name": "Willow Sports 2",
-            "link": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
+            "link": "https://tvsen7.aynaott.com/Sports1/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
             "category": "Channels"
         },
@@ -1046,13 +1060,6 @@
             "category": "English"
         },
         {
-            "id": "019de785-3bb3-70ca-b613-205c5c22da6b",
-            "name": "Discovery Science",
-            "link": "https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b4a182b0d66620e67de189fa25763c3e_playmist_discovery_science400x400.jpg",
-            "category": "English"
-        },
-        {
             "id": "019de785-3bae-7f5e-a48a-e01313b0913f",
             "name": "Discovery Turbo",
             "link": "https://tvsen3.aynaott.com/9tYGMmMS/index.m3u8",
@@ -1071,13 +1078,6 @@
             "name": "HBO 2",
             "link": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2e95a01c1a6b96b71670420cfd9d8cbc_playmist_hbo_2400x400.jpg",
-            "category": "English"
-        },
-        {
-            "id": "019de785-3bd7-7f2e-bd91-7b0fca28970f",
-            "name": "LAFF TV",
-            "link": "https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_4d77b602c1d8bbdb885ddc7e186d440e_playmist_laff_tv_400x400.jpg",
             "category": "English"
         },
         {
