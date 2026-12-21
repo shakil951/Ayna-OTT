@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-20T10:30:04.541375+06:00",
+    "updated_at": "2026-12-21T10:56:28.532441+06:00",
     "total_channels": 234,
     "channels": [
         {
@@ -7,13 +7,6 @@
             "name": "ATN Bangla",
             "link": "https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_4ff2f8e87d71747b70ab273686c9df9a_playmist_atn_bangla_400x400.jpg",
-            "category": "Bangla"
-        },
-        {
-            "id": "019de785-39a5-710a-a6eb-845e80fa8251",
-            "name": "Assam Talks",
-            "link": "https://tvsen7.aynaott.com/AssamTalks/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_175cdaa74b4bc86d10e5b9d49c50b8f1_playmist_assam_talks_400x400.jpg",
             "category": "Bangla"
         },
         {
@@ -101,13 +94,6 @@
             "category": "Bangla"
         },
         {
-            "id": "019de785-3955-7c15-983a-4bc06362816a",
-            "name": "NTV",
-            "link": "https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
-            "category": "Bangla"
-        },
-        {
             "id": "019de785-3966-7972-9dda-3707d71073ac",
             "name": "News 24 BD",
             "link": "https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8",
@@ -129,18 +115,18 @@
             "category": "Bangla"
         },
         {
-            "id": "019de785-393b-7285-8d1f-87bdfc695eb2",
-            "name": "Sangeet Bangla",
-            "link": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_68b8c3bbc8b629bbc2c00880b4546d74_playmist_sangeet_bangla400x400.jpg",
-            "category": "Bangla"
-        },
-        {
             "id": "019de785-39a1-7d4a-a6a4-08e2754485cd",
             "name": "Zee 24 Ghanta",
             "link": "https://tvsen6.aynaott.com/DpPnXP9r/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_281d2359842d306ac384314f30059648_playmist_zee_24_ghanta_400x400.jpg",
             "category": "Bangla"
+        },
+        {
+            "id": "019de785-3bc5-70aa-b7d9-555b10cb474f",
+            "name": "   \t USA TV",
+            "link": "https://tvsen7.aynaott.com/USA/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5a24c9ea31ddb4a1dd46cc0f11b79c8e_playmist_usa_tv_400x400.jpg",
+            "category": "Channels"
         },
         {
             "id": "019de785-3b5f-7a60-9c5c-1b8326d70a92",
@@ -187,7 +173,7 @@
         {
             "id": "019de785-3947-7f58-bf5b-525377fb71bd",
             "name": "ATN News",
-            "link": "https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8",
+            "link": "https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c788f2e0bc6f83a4fdde6022843368a_playmist_atn_news_400x400.jpg",
             "category": "Channels"
         },
@@ -208,7 +194,7 @@
         {
             "id": "019f400c-f681-70a8-a70f-9858e64716be",
             "name": "Amc",
-            "link": "https://tvsen6.aynaott.com/sdgavberybaebyASDDFsgf/index.m3u8",
+            "link": "https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_9db50b3bbf28a42f76b50d120b2e1db0_playmist_amc_400x400.jpg",
             "category": "Channels"
         },
@@ -245,6 +231,13 @@
             "name": "Asian TV",
             "link": "https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png",
+            "category": "Channels"
+        },
+        {
+            "id": "019de785-39a5-710a-a6eb-845e80fa8251",
+            "name": "Assam Talks",
+            "link": "https://tvsen7.aynaott.com/AssamTalks/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_175cdaa74b4bc86d10e5b9d49c50b8f1_playmist_assam_talks_400x400.jpg",
             "category": "Channels"
         },
         {
@@ -332,6 +325,13 @@
             "category": "Channels"
         },
         {
+            "id": "019de785-3bd3-70b3-9572-7521f692fc1d",
+            "name": "COMEDY CENTRAL",
+            "link": "https://tvsen7.aynaott.com/strusmtyumuru/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a95e43bd19729e1e62e5b7edccf35938_playmist_food_network_400x400.jpg",
+            "category": "Channels"
+        },
+        {
             "id": "019de785-3bcf-7b6b-8fc1-575809f11a35",
             "name": "COOKING TV",
             "link": "https://tvsen3.aynaott.com/s2FwmdbM/index.m3u8",
@@ -343,13 +343,6 @@
             "name": "CP 24",
             "link": "https://tvsen6.aynaott.com/cp24zsdertdjuzsderjzj/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_eaacf02e8523f40c627b8234c614963d_playmist_cp_24_400x400.jpg",
-            "category": "Channels"
-        },
-        {
-            "id": "019de785-3943-7dff-ae3b-9b79fed284a3",
-            "name": "Channel 24",
-            "link": "https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_82f2d197736c65ee983b3d691ad7c1f3_playmist_channel24.png",
             "category": "Channels"
         },
         {
@@ -455,6 +448,13 @@
             "name": "Discovery HD",
             "link": "https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e6222cfb0e0f7e22736f3496cc98a897_playmist_discovery_hd_400x400.jpg",
+            "category": "Channels"
+        },
+        {
+            "id": "019de785-3bb3-70ca-b613-205c5c22da6b",
+            "name": "Discovery Science",
+            "link": "https://tvsen6.aynaott.com/discovery_scienceAFF/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b4a182b0d66620e67de189fa25763c3e_playmist_discovery_science400x400.jpg",
             "category": "Channels"
         },
         {
@@ -689,6 +689,13 @@
             "category": "Channels"
         },
         {
+            "id": "019de785-3955-7c15-983a-4bc06362816a",
+            "name": "NTV",
+            "link": "https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+            "category": "Channels"
+        },
+        {
             "id": "019efa45-e6cf-77d1-ab66-0528b71c3826",
             "name": "NTV Europe",
             "link": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8",
@@ -892,13 +899,6 @@
             "category": "Channels"
         },
         {
-            "id": "019de785-3bd1-7502-8aaf-aca55d0c6489",
-            "name": "TLC HD",
-            "link": "https://tvsen6.aynaott.com/tlc_hd/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg",
-            "category": "Channels"
-        },
-        {
             "id": "019de785-39e0-76f0-9bff-68df0dc12665",
             "name": "TSN 1",
             "link": "https://tvsen7.aynaott.com/tsn1/index.m3u8",
@@ -943,7 +943,7 @@
         {
             "id": "019de785-3be0-7c5b-ad73-e7b18ab18245",
             "name": "Travel Channel",
-            "link": "https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8",
+            "link": "https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_053d8306bf2a107696349e9a93083e6b_playmist_travel_channel_400x400.jpg",
             "category": "Channels"
         },
@@ -1006,7 +1006,7 @@
         {
             "id": "019de785-39b9-7313-8fe1-ced68786a50b",
             "name": "Willow TV",
-            "link": "https://tvsen7.aynaott.com/sdnrbyyyysdf/index.m3u8",
+            "link": "https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
             "category": "Cricket"
         },
@@ -1016,13 +1016,6 @@
             "link": "https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_ac6813356117e23244894d632de90fe9_playmist_world_war_tv.jpg",
             "category": "Documentary"
-        },
-        {
-            "id": "019de785-3bc5-70aa-b7d9-555b10cb474f",
-            "name": "   \t USA TV",
-            "link": "https://tvsen7.aynaott.com/USA/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5a24c9ea31ddb4a1dd46cc0f11b79c8e_playmist_usa_tv_400x400.jpg",
-            "category": "English"
         },
         {
             "id": "019de785-3b8e-7371-9211-d19b9ddac773",
@@ -1060,20 +1053,6 @@
             "category": "English"
         },
         {
-            "id": "019de785-3bd3-70b3-9572-7521f692fc1d",
-            "name": "COMEDY CENTRAL",
-            "link": "https://tvsen7.aynaott.com/strusmtyumuru/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a95e43bd19729e1e62e5b7edccf35938_playmist_food_network_400x400.jpg",
-            "category": "English"
-        },
-        {
-            "id": "019de785-3bb3-70ca-b613-205c5c22da6b",
-            "name": "Discovery Science",
-            "link": "https://tvsen6.aynaott.com/discovery_scienceAFF/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b4a182b0d66620e67de189fa25763c3e_playmist_discovery_science400x400.jpg",
-            "category": "English"
-        },
-        {
             "id": "019de785-3bae-7f5e-a48a-e01313b0913f",
             "name": "Discovery Turbo",
             "link": "https://tvsen3.aynaott.com/9tYGMmMS/index.m3u8",
@@ -1090,7 +1069,7 @@
         {
             "id": "019de785-3ba0-791c-8c0e-49ddadbe2415",
             "name": "Fox 5",
-            "link": "https://tvsen6.aynaott.com/fox5dfjusdruj/index.m3u8",
+            "link": "https://tvsen6.aynaott.com/fox5dfjusdAFadefg/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_fd05780c80bb076f35db9e243ee2d5f7_playmist_fox_5_400x400.jpg",
             "category": "English"
         },
@@ -1134,6 +1113,13 @@
             "name": "Sky News",
             "link": "https://tvsen5.aynaott.com/skynews/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_245b453c334a625e5049ee95e8a1eb13_playmist_sky_news_400x400.jpg",
+            "category": "English"
+        },
+        {
+            "id": "019de785-3bd1-7502-8aaf-aca55d0c6489",
+            "name": "TLC HD",
+            "link": "https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg",
             "category": "English"
         },
         {
@@ -1242,13 +1228,6 @@
             "category": "Hindi"
         },
         {
-            "id": "019efa45-e724-7ca0-90fd-8a837b01220c",
-            "name": "Goldmines Bollywood",
-            "link": "https://tvsen6.aynaott.com/55xNrLdf/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/11e8e13a9149c40a88859cdc0fd5f6c3.jpg",
-            "category": "Hindi"
-        },
-        {
             "id": "019f2cfa-a46a-708d-9eac-b0b6b4a4733d",
             "name": "HiDost",
             "link": "https://tvsen6.aynaott.com/6XDrdRHa/index.m3u8",
@@ -1354,6 +1333,13 @@
             "category": "Kids"
         },
         {
+            "id": "019efa45-e724-7ca0-90fd-8a837b01220c",
+            "name": "Goldmines Bollywood",
+            "link": "https://tvsen6.aynaott.com/55xNrLdf/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/11e8e13a9149c40a88859cdc0fd5f6c3.jpg",
+            "category": "Movies"
+        },
+        {
             "id": "019de785-3a57-7892-b06f-caf61a17d1cb",
             "name": "Goldmines Movies",
             "link": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
@@ -1403,6 +1389,13 @@
             "category": "Music"
         },
         {
+            "id": "019de785-393b-7285-8d1f-87bdfc695eb2",
+            "name": "Sangeet Bangla",
+            "link": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_68b8c3bbc8b629bbc2c00880b4546d74_playmist_sangeet_bangla400x400.jpg",
+            "category": "Music"
+        },
+        {
             "id": "019de785-3c2b-750a-a77e-06dda24907f2",
             "name": "ABN ",
             "link": "https://mediaserver.abnvideos.com/streams/abnurdu.m3u8",
@@ -1431,9 +1424,16 @@
             "category": "News"
         },
         {
+            "id": "019de785-3943-7dff-ae3b-9b79fed284a3",
+            "name": "Channel 24",
+            "link": "https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_82f2d197736c65ee983b3d691ad7c1f3_playmist_channel24.png",
+            "category": "News"
+        },
+        {
             "id": "019de785-3968-7782-b69b-7c6151ae6fe1",
             "name": "DBC News",
-            "link": "https://tvsen6.aynaott.com/pF66TkzxfnunSFSdS/index.m3u8",
+            "link": "https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_f38ba3f3f90338a11e3004e52cf804af_playmist_dbc_news_400x400.jpg",
             "category": "News"
         },
