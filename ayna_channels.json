@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-25T11:27:59.781840+06:00",
+    "updated_at": "2026-12-25T20:41:30.977855+06:00",
     "total_channels": 234,
     "channels": [
         {
@@ -7,13 +7,6 @@
             "name": "ATN Bangla",
             "link": "https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_4ff2f8e87d71747b70ab273686c9df9a_playmist_atn_bangla_400x400.jpg",
-            "category": "Bangla"
-        },
-        {
-            "id": "019de785-39a5-710a-a6eb-845e80fa8251",
-            "name": "Assam Talks",
-            "link": "https://tvsen7.aynaott.com/AssamTalks/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_175cdaa74b4bc86d10e5b9d49c50b8f1_playmist_assam_talks_400x400.jpg",
             "category": "Bangla"
         },
         {
@@ -245,6 +238,13 @@
             "name": "Asian TV",
             "link": "https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png",
+            "category": "Channels"
+        },
+        {
+            "id": "019de785-39a5-710a-a6eb-845e80fa8251",
+            "name": "Assam Talks",
+            "link": "https://tvsen7.aynaott.com/AssamTalks/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_175cdaa74b4bc86d10e5b9d49c50b8f1_playmist_assam_talks_400x400.jpg",
             "category": "Channels"
         },
         {
