@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-24T11:39:28.316979+06:00",
+    "updated_at": "2026-12-25T11:27:59.781840+06:00",
     "total_channels": 234,
     "channels": [
         {
@@ -332,6 +332,13 @@
             "category": "Channels"
         },
         {
+            "id": "019de785-3bd3-70b3-9572-7521f692fc1d",
+            "name": "COMEDY CENTRAL",
+            "link": "https://tvsen7.aynaott.com/strusmtyumuru/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a95e43bd19729e1e62e5b7edccf35938_playmist_food_network_400x400.jpg",
+            "category": "Channels"
+        },
+        {
             "id": "019de785-3bcf-7b6b-8fc1-575809f11a35",
             "name": "COOKING TV",
             "link": "https://tvsen3.aynaott.com/s2FwmdbM/index.m3u8",
@@ -455,6 +462,13 @@
             "name": "Discovery HD",
             "link": "https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e6222cfb0e0f7e22736f3496cc98a897_playmist_discovery_hd_400x400.jpg",
+            "category": "Channels"
+        },
+        {
+            "id": "019de785-3bb3-70ca-b613-205c5c22da6b",
+            "name": "Discovery Science",
+            "link": "https://tvsen6.aynaott.com/discovery_scienceAFF/index.m3u8",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b4a182b0d66620e67de189fa25763c3e_playmist_discovery_science400x400.jpg",
             "category": "Channels"
         },
         {
@@ -1050,20 +1064,6 @@
             "name": "Aljazeera News",
             "link": "https://tvsen5.aynaott.com/euNaV2R5/index.m3u8",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c8ecdf803a94e7b04619fb573f201146_playmist_aljazeera_news400x400.jpg",
-            "category": "English"
-        },
-        {
-            "id": "019de785-3bd3-70b3-9572-7521f692fc1d",
-            "name": "COMEDY CENTRAL",
-            "link": "https://tvsen7.aynaott.com/strusmtyumuru/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a95e43bd19729e1e62e5b7edccf35938_playmist_food_network_400x400.jpg",
-            "category": "English"
-        },
-        {
-            "id": "019de785-3bb3-70ca-b613-205c5c22da6b",
-            "name": "Discovery Science",
-            "link": "https://tvsen6.aynaott.com/discovery_scienceAFF/index.m3u8",
-            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b4a182b0d66620e67de189fa25763c3e_playmist_discovery_science400x400.jpg",
             "category": "English"
         },
         {
